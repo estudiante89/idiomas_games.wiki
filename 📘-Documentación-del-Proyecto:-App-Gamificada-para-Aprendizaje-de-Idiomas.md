@@ -31,24 +31,24 @@ Opcional: React Native para una futura versión móvil
 HU1: Quiz rápido de vocabulario
 Como usuario quiero jugar quizzes rápidos para practicar vocabulario, para mantenerme motivado diariamente.
 
-✅ Criterio: El quiz debe tener mínimo 5 preguntas.
+ Criterio: El quiz debe tener mínimo 5 preguntas.
 
-✅ Criterio: Mostrar retroalimentación inmediata (correcto/incorrecto).
+ Criterio: Mostrar retroalimentación inmediata (correcto/incorrecto).
 
 HU2: Recompensas por completar quizzes
 Como usuario quiero ganar recompensas por completar quizzes, para sentir progreso.
 
-✅ Criterio: Al completar un quiz, se actualiza la puntuación y se desbloquea una recompensa visual.
+ Criterio: Al completar un quiz, se actualiza la puntuación y se desbloquea una recompensa visual.
 
 HU3: Ver nivel actual
 Como usuario quiero ver mi nivel actual, para saber cuánto he avanzado.
 
-✅ Criterio: El sistema debe mostrar el nivel basado en puntos acumulados.
+ Criterio: El sistema debe mostrar el nivel basado en puntos acumulados.
 
 ✅ 5. Atributos de Calidad (ASRs)
-⏱ Tiempo de respuesta: Todas las interacciones deben responder en menos de 1 segundo.
+ Tiempo de respuesta: Todas las interacciones deben responder en menos de 1 segundo.
 
-📱 Usabilidad móvil: Interfaz optimizada para pantallas pequeñas y uso táctil intuitivo.
+ Usabilidad móvil: Interfaz optimizada para pantallas pequeñas y uso táctil intuitivo.
 
 ✅ 6. Arquitectura de Software (Frontend sin Backend)
 Framework: Next.js (modo SPA o PWA)
